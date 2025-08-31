@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+openai
+python-dotenv
+pypdf
+pinecone
+requests
+pymupdf
+fastapi
+uvicorn[standard]
